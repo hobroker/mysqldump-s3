@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 LABEL maintainer="hobroker"
 
 ENV AWS_S3_BUCKET_DIR=""
